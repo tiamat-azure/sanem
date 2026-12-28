@@ -88,7 +88,6 @@ opérationnel, ajouté sur demande du propriétaire).
 ```
 sanem/
 ├── AGENTS.md                 # contexte agent (voir §15)
-├── CLAUDE.md                 # symlink -> AGENTS.md
 ├── README.md                 # doc humaine (voir §15)
 ├── PRD.md                    # ce document
 ├── Makefile                  # exception approuvée
@@ -848,8 +847,8 @@ Deux fichiers, deux publics distincts :
 - **`AGENTS.md`** - contexte pour les agents de code, **rédigé en suivant strictement la
   skill `init-agent`** : sections *What this project does / Commands / Architecture / Code
   conventions / Tests / Known pitfalls / Configuration*, en **anglais**, sous 60 lignes si
-  possible, pointeurs plutôt que copies, et **`CLAUDE.md` créé en symlink vers
-  `AGENTS.md`** (jamais une copie). Les pièges du §13 y sont résumés en une ligne chacun,
+  possible, pointeurs plutôt que copies, sans `CLAUDE.md` (Claude Code lit `AGENTS.md`
+  nativement). Les pièges du §13 y sont résumés en une ligne chacun,
   avec renvoi vers ce PRD pour le détail. **Il décrit encore l'architecture v2 : il doit
   être mis à jour dans le même lot que le code, sinon le prochain agent repart d'une carte
   périmée.**
